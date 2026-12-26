@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes">
-    <title>Sheru Bhai | City Edition</title>
+    <title>RND | City Edition</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
@@ -11,7 +11,7 @@
     <div id="game-container">
       <canvas id="unity-canvas" tabindex="-1"></canvas>
 
-      <div id="sheru-loading" role="status" aria-label="Loading Sheru Bhai">
+      <div id="sheru-loading" role="status" aria-label="Loading RND">
         <div class="loading-bg"></div>
         <div class="overlay-left"></div>
         <div class="overlay-bottom"></div>
@@ -76,7 +76,6 @@
           "TIP: Press TAB in Multiplayer Arena to view live scores and ability cooldowns."
         ];
 
-        // Spawn ambient golden ember particles
         for (var i = 0; i < 24; i++) {
           var e = document.createElement("span");
           e.className = "ember";
@@ -90,7 +89,6 @@
           emberLayer.appendChild(e);
         }
 
-        // Cycle pro-tips cleanly while loading
         var tipIndex = 0;
         tipEl.textContent = tips[0];
         var tipInterval = setInterval(function () {
@@ -141,9 +139,9 @@
           frameworkUrl: buildUrl + "/Sheru-Bhai-Game.framework.js.br",
           codeUrl: buildUrl + "/Sheru-Bhai-Game.wasm.br",
           streamingAssetsUrl: "StreamingAssets",
-          companyName: "SheruBhaiStudio",
-          productName: "Sheru Bhai",
-          productVersion: "1.0.0",
+          companyName: "DefaultCompany",
+          productName: "RND",
+          productVersion: "0.1.0",
           showBanner: showBanner
         };
 
